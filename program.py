@@ -34,8 +34,20 @@
 # for i in range(5):
 #     print(i)
 
+# name = 'Yashashree'
+# vowels= 'aAeEiIoOuU'
+# for i in name:
+#     if vowels in name:
+#         print(name.replace(vowels,'z'))
+
 name = 'Yashashree'
-vowels= 'aAeEiIoOuU'
-for i in name:
-    if vowels in name:
-        print(name.replace(vowels,'z'))
+vowels = 'aAeEiIoOuU'
+result = ''
+
+for ch in name:
+    if ch in vowels:
+        result += 'z'
+    else:
+        result += ch
+
+print(result)
